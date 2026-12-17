@@ -2,7 +2,7 @@
 
 Sentinel is a continuously evolving design intelligence system. It develops defensible, original design judgment from attributed evidence, contextual knowledge, human review, experiments, outcomes, correction and retention.
 
-The repository is also becoming a portable design brain for AI hosts. Its portable skills provide a common workflow, while host adapters handle platform-specific discovery and tools. Portability does not imply identical models, automatic tool access, or verified cross-host execution.
+The repository is also becoming a portable design brain and specialist skill ecosystem for AI hosts. Its target is not merely clean UI: it is original, high-quality digital experiences ranging from precise product interfaces to motion-led storytelling, advanced interaction, 3D, WebGL, and immersive websites when the brief calls for them.
 
 ## What exists
 
@@ -12,7 +12,8 @@ The repository is also becoming a portable design brain for AI hosts. Its portab
 - Designer and Studio handoff validation.
 - Curated Brand and Category Visual Intelligence under the evidence and review policy.
 - A real-source W3C grounded pilot whose pending records remain visibly unapproved.
-- Original portable Agent Skills compatible entry points and a specialist routing registry.
+- Original portable core, router, and Creative Experience Engineering skills.
+- A registered specialist ecosystem including Unslop, Hallmark, Hairline Create, Hairline Adopt, Astryx, and future extensible capabilities.
 
 Demonstrations use fictional fixtures where identified. They do not claim autonomous research, actual human approval, or proven improvements to design quality.
 
@@ -23,7 +24,7 @@ Demonstrations use fictional fixtures where identified. They do not claim autono
 - [Brand and Category Visual Intelligence](brain/brand-intelligence/README.md)
 - [Original planning baseline and reconciliation](docs/upstream-baseline/RECONCILIATION.md)
 - [Portable core skill](skills/sentinel-designer-brain/SKILL.md)
-- [Skill router](skills/router/SKILL.md) and [specialist registry](skills/registry.json)
+- [Skill router](skills/router/SKILL.md), [creative experience engineering](skills/creative-experience-engineering/SKILL.md), and [specialist registry](skills/registry.json)
 - [Platform portability](docs/PORTABILITY.md)
 - [Adopting Sentinel in a project](docs/ADOPTION.md)
 - [Routing acceptance tests](docs/ROUTING-TESTS.md)
@@ -41,14 +42,14 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.lock
 .\.venv\Scripts\python.exe -m sentinel validate
 .\.venv\Scripts\python.exe -m unittest discover -v
-.\.venv\Scripts\python.exe -m sentinel --db :memory: --fixture-mode demo
+.\.\.venv\Scripts\python.exe -m sentinel --db :memory: --fixture-mode demo
 ```
 
 The demo needs no network or credentials. A persistent demo can use a new path such as `--db data/demo.sqlite3`; it refuses a populated database. Live databases reject fixture records.
 
 ## Boundaries
 
-- Sentinel owns design judgment. Specialist skills are optional execution capabilities.
+- Sentinel owns design judgment. Specialist skills are required ecosystem capabilities with contextual activation, not a bundle to run blindly.
 - Studio Brain owns imagery production. Designer owns design fit and the Designer to Studio handoff.
 - Third-party specialist skill source content is not vendored unless redistribution rights are verified.
 - Host adapters do not share OAuth credentials or local permissions.
