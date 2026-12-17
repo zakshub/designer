@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "registry_kind": "metadata_and_routing",
+  "canonical_design_authority": "Sentinel Designer Brain",
+  "skills": [
+    {
+      "id": "sentinel-designer-brain",
+      "name": "Sentinel Designer Brain",
+      "path": "sentinel-designer-brain/SKILL.md",
+      "role": "core",
+      "status": "maintained_here",
+      "redistribution": "original_repository_content"
+    },
+    {
+      "id": "sentinel-design-skill-router",
+      "name": "Sentinel Design Skill Router",
+      "path": "router/SKILL.md",
+      "role": "router",
+      "status": "maintained_here",
+      "redistribution": "original_repository_content"
+    },
+    {
+      "id": "unslop",
+      "name": "Unslop",
+      "role": "specialist",
+      "scope": "Contextual cleanup and redesign of generic or low-quality interface patterns",
+      "status": "installed_in_user_environment",
+      "source_location": "User Antigravity global skills directory",
+      "redistribution": "unverified_do_not_copy_upstream_content",
+      "routing": "Only when an existing interface needs this kind of visual cleanup"
+    },
+    {
+      "id": "hallmark",
+      "name": "Hallmark",
+      "role": "specialist",
+      "scope": "Visual concept and execution for new marketing or product experiences",
+      "status": "installed_in_user_environment",
+      "source_location": "User Antigravity global skills directory",
+      "redistribution": "unverified_do_not_copy_upstream_content",
+      "routing": "Only when a new experience needs a deliberate visual concept"
+    },
+    {
+      "id": "hairline-create",
+      "name": "Hairline Create",
+      "role": "specialist",
+      "scope": "Creation of new Hairline illustration assets",
+      "status": "installed_in_user_environment",
+      "source_location": "User Antigravity global skills directory",
+      "redistribution": "unverified_do_not_copy_upstream_content",
+      "routing": "Only for new illustration work that matches the skill"
+    },
+    {
+      "id": "hairline-adopt",
+      "name": "Hairline Adopt",
+      "role": "specialist",
+      "scope": "Adoption or conversion of existing SVG artwork into Hairline conventions",
+      "status": "installed_in_user_environment",
+      "source_location": "User Antigravity global skills directory",
+      "redistribution": "unverified_do_not_copy_upstream_content",
+      "routing": "Only when adopting or converting existing artwork"
+    },
+    {
+      "id": "astryx-design-system",
+      "name": "Astryx Design System",
+      "role": "specialist",
+      "scope": "Design system and interface work in compatible React and StyleX projects",
+      "status": "installed_in_user_environment",
+      "source_location": "User Antigravity global skills directory",
+      "redistribution": "unverified_do_not_copy_upstream_content",
+      "compatibility": {
+        "react": ">=19",
+        "react_dom": ">=19",
+        "node": ">=22.13",
+        "stylex": "^0.19"
+      },
+      "routing": "Only after inspecting package manifests and verifying every compatibility prerequisite"
+    }
+  ]
+}
