@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f8f5"><meta name="description" content="Wellnest connects you with trusted doctors and convenient healthcare.">
+<title>Wellnest | Care that fits your life</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="#top" aria-label="Wellnest home"><span class="brand-mark" aria-hidden="true">✳</span>wellnest</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+<nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="#care">Care options</a><a href="#specialties">Specialties</a><a href="#how-it-works">How it works</a><a href="#for-clinicians">For clinicians</a><a class="nav-mobile-link" href="#find-care">Find a doctor</a></nav>
+<div class="nav-actions"><button class="theme-toggle" type="button" aria-label="Switch to dark appearance" title="Switch appearance">◐</button><a class="text-link" href="#sign-in">Sign in</a><a class="button button-small" href="#find-care">Find a doctor <span>↗</span></a></div>
+</div></header>
+<main id="main">
+<section class="hero section-pad" id="top"><div class="container hero-grid">
+<div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> HEALTHCARE, ON YOUR TERMS</div><h1>Good care should<br>fit <em>your life.</em></h1>
+<p class="hero-lede">Connect with experienced doctors, get answers you can trust, and make your next health decision with confidence.</p>
+<div class="hero-actions"><a class="button" href="#find-care">Find your doctor <span>↗</span></a><a class="quiet-link" href="#how-it-works"><span class="play-icon">▶</span> See how it works</a></div>
+<div class="trust-strip"><div class="avatar-stack" aria-hidden="true"><span>AM</span><span>SK</span><span>JL</span></div><div><strong>Care that starts with listening.</strong><small>Thoughtful support at every step.</small></div></div></div>
+<div class="hero-visual"><div class="hero-photo-wrap"><img class="hero-photo" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=1100&q=85" alt="Doctor in a white coat in a bright clinical setting" fetchpriority="high"><div class="photo-caption"><span class="caption-icon">✳</span><span><strong>Care, made more human</strong><small>Real people. Thoughtful medicine.</small></span></div></div>
+<div class="floating-note note-top"><span class="note-icon">✓</span><span><strong>Care you can count on</strong><small>Clear next steps, always</small></span></div><div class="floating-note note-bottom"><span class="pulse-mark">+</span><span><strong>Here when you need us</strong><small>Start with the right specialist</small></span></div></div>
+</div></section>
+<section class="search-section" id="find-care"><div class="container search-panel"><div class="search-heading"><span class="eyebrow">A GOOD PLACE TO START</span><h2>Find care that feels right.</h2><p>Search by specialty or tell us what you need.</p></div>
+<form class="care-search" id="care-search"><label class="field"><span>I'm looking for</span><select id="specialty-select" name="specialty"><option value="">Any specialty</option><option>Primary care</option><option>Cardiology</option><option>Dermatology</option><option>Family medicine</option><option>Neurology</option><option>Pediatrics</option><option>Women's health</option></select></label>
+<label class="field"><span>Appointment type</span><select name="visit"><option>Video consultation</option><option>In-person visit</option><option>Either</option></select></label><button class="button search-button" type="submit">Explore doctors <span>→</span></button></form><p class="search-feedback" id="search-feedback" role="status" aria-live="polite"></p></div></section>
+<section class="section-pad specialties" id="specialties"><div class="container"><div class="section-heading"><div><span class="eyebrow">CARE FOR EVERY CHAPTER</span><h2>Start with what matters.</h2></div><a class="quiet-link" href="#find-care">Explore all care <span>↗</span></a></div>
+<div class="specialty-grid">
+<a class="specialty-card" href="#find-care" data-specialty="Primary care"><span class="specialty-icon icon-sand">◎</span><strong>Primary care</strong><small>Your everyday health, in good hands.</small><span class="card-arrow">↗</span></a>
+<a class="specialty-card" href="#find-care" data-specialty="Cardiology"><span class="specialty-icon icon-lilac">♡</span><strong>Heart health</strong><small>Expert support for a healthier heart.</small><span class="card-arrow">↗</span></a>
+<a class="specialty-card" href="#find-care" data-specialty="Dermatology"><span class="specialty-icon icon-blue">◌</span><strong>Skin health</strong><small>Care for the skin you live in.</small><span class="card-arrow">↗</span></a>
+<a class="specialty-card" href="#find-care" data-specialty="Women's health"><span class="specialty-icon icon-rose">✳</span><strong>Women's health</strong><small>Personal care through every stage.</small><span class="card-arrow">↗</span></a>
+</div></div></section>
+<section class="care-band section-pad" id="care"><div class="container care-grid"><div class="care-image"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional speaking with a patient" loading="lazy"><div class="image-stamp"><span>01</span><span>Care is a conversation.</span></div></div>
+<div class="care-copy"><span class="eyebrow">MORE THAN AN APPOINTMENT</span><h2>Feel heard.<br>Know your next step.</h2><p>Healthcare can feel complicated. We make it easier to connect with the right professional, understand your options, and stay in control of your care journey.</p>
+<ul class="check-list"><li><span>✓</span> Convenient access to qualified professionals</li><li><span>✓</span> Clear information before and after your visit</li><li><span>✓</span> A care experience built around your needs</li></ul><a class="button button-outline" href="#how-it-works">Discover the experience <span>↗</span></a></div></div></section>
+<section class="section-pad steps" id="how-it-works"><div class="container"><div class="section-heading centered"><div><span class="eyebrow">SIMPLE BY DESIGN</span><h2>Care, without the runaround.</h2><p>Three straightforward steps to get moving.</p></div></div>
+<div class="steps-grid"><article class="step-card"><span class="step-number">01</span><div class="step-icon">⌕</div><h3>Find your fit</h3><p>Explore care options and choose a professional who matches your needs.</p></article><article class="step-card"><span class="step-number">02</span><div class="step-icon">▦</div><h3>Choose a time</h3><p>Pick an appointment format and time that works with your day.</p></article><article class="step-card"><span class="step-number">03</span><div class="step-icon">↗</div><h3>Move forward</h3><p>Meet with your clinician and leave with a clearer next step.</p></article></div></div></section>
+<section class="clinician-band section-pad" id="for-clinicians"><div class="container clinician-grid"><div><span class="eyebrow eyebrow-light">FOR THE PEOPLE WHO CARE</span><h2>Good care takes<br><em>good people.</em></h2><p>We believe clinicians do their best work when the experience works for them, too. Explore a more connected way to support the people in your care.</p><a class="button button-light" href="mailto:partners@example.com">Explore clinician opportunities <span>↗</span></a></div><div class="clinician-photo"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=900&q=85" alt="Doctor in a clinical environment" loading="lazy"></div></div></section>
+<section class="closing-cta section-pad"><div class="container closing-inner"><span class="eyebrow">YOUR NEXT STEP STARTS HERE</span><h2>A little more clarity.<br>A lot more <em>care.</em></h2><a class="button" href="#find-care">Find the care you need <span>↗</span></a></div></section>
+</main>
+<footer class="site-footer" id="sign-in"><div class="container footer-main"><div class="footer-brand"><a class="brand brand-light" href="#top"><span class="brand-mark">✳</span>wellnest</a><p>Healthcare that makes room<br>for real life.</p></div><div class="footer-col"><strong>Explore</strong><a href="#care">Care options</a><a href="#specialties">Specialties</a><a href="#how-it-works">How it works</a></div><div class="footer-col"><strong>For clinicians</strong><a href="#for-clinicians">Join our network</a><a href="mailto:partners@example.com">Partnerships</a></div><div class="footer-col"><strong>Support</strong><a href="mailto:hello@example.com">Contact us</a><a href="#sign-in">Sign in</a><a href="#sign-in">Privacy &amp; terms</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> Wellnest. Concept website.</span><span>Care information should always be confirmed with a qualified professional.</span></div></footer>
+</body></html>
