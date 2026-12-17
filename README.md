@@ -18,15 +18,19 @@ Demonstrations use fictional fixtures where identified. They do not claim autono
 
 ## Start here
 
-1. [Sentinel identity](SENTINEL.md)
-2. [Constitution](constitution/README.md)
-3. [Executable architecture](brain/architecture.md)
-4. [Portable core skill](skills/sentinel-designer-brain/SKILL.md)
-5. [Skill router](skills/router/SKILL.md)
-6. [Specialist registry](skills/registry.json)
-7. [Platform portability](docs/PORTABILITY.md)
-8. [Adopting Sentinel in a project](docs/ADOPTION.md)
-9. [Routing acceptance tests](docs/ROUTING-TESTS.md)
+- [Sentinel identity](SENTINEL.md) and [constitution](constitution/README.md)
+- [Executable architecture](brain/architecture.md), [schemas](schemas/README.md), and [validation](validation/README.md)
+- [Brand and Category Visual Intelligence](brain/brand-intelligence/README.md)
+- [Original planning baseline and reconciliation](docs/upstream-baseline/RECONCILIATION.md)
+- [Portable core skill](skills/sentinel-designer-brain/SKILL.md)
+- [Skill router](skills/router/SKILL.md) and [specialist registry](skills/registry.json)
+- [Platform portability](docs/PORTABILITY.md)
+- [Adopting Sentinel in a project](docs/ADOPTION.md)
+- [Routing acceptance tests](docs/ROUTING-TESTS.md)
+- [Real-source W3C label pilot](pilots/wcag-labels/README.md)
+- [Operator runbook](docs/RUNBOOK.md)
+- [Authenticated API and account setup](docs/API.md)
+- [Completion report](docs/PHASE_0_1_REPORT.md), [status](docs/STATUS.md), and [architecture decisions](docs/architecture/ADR-002-executable-backend.md)
 
 ## Existing backend
 
@@ -40,7 +44,7 @@ python -m venv .venv
 .\.venv\Scripts\python.exe -m sentinel --db :memory: --fixture-mode demo
 ```
 
-The demo needs no network or credentials. See [operator runbook](docs/RUNBOOK.md), [authenticated API](docs/API.md), [completion report](docs/PHASE_0_1_REPORT.md), and [status](docs/STATUS.md).
+The demo needs no network or credentials. A persistent demo can use a new path such as `--db data/demo.sqlite3`; it refuses a populated database. Live databases reject fixture records.
 
 ## Boundaries
 
