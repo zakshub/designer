@@ -24,7 +24,7 @@ assert len(audit.ids) == len(set(audit.ids)), "Duplicate HTML id found"
 missing = sorted(set(audit.hrefs) - set(audit.ids))
 assert not missing, f"Broken in-page links: {missing}"
 assert "<main" in html and "<header" in html and "<footer" in html
-assert re.search(r"@media\\s*\\(max-width:\\s*720px\\)", css)
-assert re.search(r"@media\\s*\\(max-width:\\s*420px\\)", css)
+assert re.search(r"@media\s*\(max-width:\s*720px\)", css)
+assert re.search(r"@media\s*\(max-width:\s*420px\)", css)
 assert "prefers-reduced-motion" in css
 print(f"HTML/CSS smoke audit passed: {len(audit.ids)} unique IDs, {len(audit.hrefs)} in-page links, responsive breakpoints present.")
