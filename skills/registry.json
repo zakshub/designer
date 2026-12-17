@@ -1,7 +1,12 @@
 {
-  "schema_version": "1.0.0",
-  "registry_kind": "metadata_and_routing",
+  "schema_version": "1.1.0",
+  "registry_kind": "mandatory_ecosystem_with_contextual_routing",
   "canonical_design_authority": "Sentinel Designer Brain",
+  "ecosystem_policy": {
+    "required": true,
+    "meaning": "All listed core and specialist capabilities are part of the design system and must be considered during routing. This does not mean every specialist is executed on every task.",
+    "future_skills": "New specialist capabilities must be registered with scope, prerequisites, provenance, compatibility, execution requirements, and acceptance checks before being treated as available."
+  },
   "skills": [
     {
       "id": "sentinel-designer-brain",
@@ -9,6 +14,7 @@
       "path": "sentinel-designer-brain/SKILL.md",
       "role": "core",
       "status": "maintained_here",
+      "required": true,
       "redistribution": "original_repository_content"
     },
     {
@@ -17,54 +23,70 @@
       "path": "router/SKILL.md",
       "role": "router",
       "status": "maintained_here",
+      "required": true,
+      "redistribution": "original_repository_content"
+    },
+    {
+      "id": "creative-experience-engineering",
+      "name": "Creative Experience Engineering",
+      "path": "creative-experience-engineering/SKILL.md",
+      "role": "specialist",
+      "status": "maintained_here",
+      "required": true,
+      "activation": "Contextual. Evaluate for every website or interactive experience task; execute only when the brief warrants advanced interaction, motion, storytelling, 3D, WebGL, or immersive production.",
       "redistribution": "original_repository_content"
     },
     {
       "id": "unslop",
       "name": "Unslop",
       "role": "specialist",
-      "scope": "Contextual cleanup and redesign of generic or low-quality interface patterns",
+      "scope": "Detect and remove generic, repetitive, low-quality, or recognizably AI-generated interface patterns while preserving product fit.",
       "status": "installed_in_user_environment",
+      "required": true,
       "source_location": "User Antigravity global skills directory",
       "redistribution": "unverified_do_not_copy_upstream_content",
-      "routing": "Only when an existing interface needs this kind of visual cleanup"
+      "routing": "Mandatory consideration on every existing interface redesign and visual quality review; execute when generic patterns are present."
     },
     {
       "id": "hallmark",
       "name": "Hallmark",
       "role": "specialist",
-      "scope": "Visual concept and execution for new marketing or product experiences",
+      "scope": "Develop a distinctive visual concept and execute a new marketing or product experience.",
       "status": "installed_in_user_environment",
+      "required": true,
       "source_location": "User Antigravity global skills directory",
       "redistribution": "unverified_do_not_copy_upstream_content",
-      "routing": "Only when a new experience needs a deliberate visual concept"
+      "routing": "Mandatory consideration for new concept-led websites and product experiences; execute when its scope fits."
     },
     {
       "id": "hairline-create",
       "name": "Hairline Create",
       "role": "specialist",
-      "scope": "Creation of new Hairline illustration assets",
+      "scope": "Create new illustration assets using Hairline conventions.",
       "status": "installed_in_user_environment",
+      "required": true,
       "source_location": "User Antigravity global skills directory",
       "redistribution": "unverified_do_not_copy_upstream_content",
-      "routing": "Only for new illustration work that matches the skill"
+      "routing": "Consider whenever bespoke illustration is part of the brief; execute only when the requested illustration matches its conventions."
     },
     {
       "id": "hairline-adopt",
       "name": "Hairline Adopt",
       "role": "specialist",
-      "scope": "Adoption or conversion of existing SVG artwork into Hairline conventions",
+      "scope": "Adopt or convert existing SVG artwork into Hairline conventions.",
       "status": "installed_in_user_environment",
+      "required": true,
       "source_location": "User Antigravity global skills directory",
       "redistribution": "unverified_do_not_copy_upstream_content",
-      "routing": "Only when adopting or converting existing artwork"
+      "routing": "Consider when existing SVG artwork needs conversion or adoption; preserve source assets."
     },
     {
       "id": "astryx-design-system",
       "name": "Astryx Design System",
       "role": "specialist",
-      "scope": "Design system and interface work in compatible React and StyleX projects",
+      "scope": "Design system and interface work in compatible React and StyleX projects.",
       "status": "installed_in_user_environment",
+      "required": true,
       "source_location": "User Antigravity global skills directory",
       "redistribution": "unverified_do_not_copy_upstream_content",
       "compatibility": {
@@ -73,7 +95,39 @@
         "node": ">=22.13",
         "stylex": "^0.19"
       },
-      "routing": "Only after inspecting package manifests and verifying every compatibility prerequisite"
+      "routing": "Always check compatibility for React projects. Activate only after inspecting package manifests and verifying every prerequisite."
+    }
+  ],
+  "capability_domains": [
+    {
+      "id": "motion",
+      "name": "Motion design",
+      "examples": ["GSAP", "ScrollTrigger", "CSS animations", "page transitions", "kinetic typography", "micro-interactions"],
+      "activation": "When motion communicates hierarchy, feedback, continuity, narrative, or brand character."
+    },
+    {
+      "id": "interaction",
+      "name": "Advanced interaction",
+      "examples": ["Rive", "SVG", "Canvas", "drag interactions", "sliders", "custom navigation", "interactive storytelling"],
+      "activation": "When interaction improves comprehension, exploration, feedback, or the central product experience."
+    },
+    {
+      "id": "realtime-3d",
+      "name": "3D and realtime graphics",
+      "examples": ["Three.js", "WebGL", "WebGPU", "GLSL shaders", "interactive models", "lighting and materials"],
+      "activation": "When spatial depth, product visualization, simulation, or immersive narrative materially improves the brief."
+    },
+    {
+      "id": "immersive-storytelling",
+      "name": "Immersive storytelling",
+      "examples": ["scroll-driven narrative", "parallax", "pinned sequences", "cinematic transitions", "spatial navigation", "sound design"],
+      "activation": "When the content and story justify a guided or exploratory experience."
+    },
+    {
+      "id": "creative-production",
+      "name": "Creative production pipeline",
+      "examples": ["Blender", "After Effects", "compositing", "rendered sequences", "optimized 3D and video assets"],
+      "activation": "When bespoke visual assets or production workflows are required and the host has the necessary tools."
     }
   ]
 }
